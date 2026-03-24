@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --paper-white: #ffffff;
+  --ink-blue: #003399;
+  --graphite-black: #1a1a1a;
+  --marker-yellow: rgba(255, 255, 0, 0.3);
+  --shadow: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Caveat', cursive;
+  background-color: #ffffff;
+  color: var(--ink-blue);
+  font-size: 1.6rem; /* Increased base font size for handwritten font */
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+.notebook-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.page {
+  background-color: var(--paper-white);
+  padding: 80px 0;
+  position: relative;
+  min-height: auto;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-split {
+  display: flex;
+  flex-direction: row; /* Ensure row layout on desktop */
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 100vh; /* Set hero to full view height on desktop */
+}
+
+.hero-column {
+  flex: 1;
+}
+
+.hero-left {
+  text-align: center;
+}
+
+.hero-left p {
+  font-size: 2rem; /* Increased from inline 1.5rem */
+}
+
+.hero-right {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-right p {
+  font-size: 1.6rem; /* Increased from inline 1.3rem */
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.hero-center {
+  display: flex;
+  justify-content: center;
+  flex: 1.5;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.1));
+}
+
+/* Projects Three-Column Layout */
+.projects-split {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.projects-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.projects-center, .skills-center {
+  flex: 1.2;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Skills Split Layout */
+.skills-split {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.skills-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-list {
+  list-style: none;
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem;
+  color: var(--ink-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  gap: 15px;
+}
+
+/* Contact Two-Column Layout */
+.contact-split {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  width: 100%;
+}
+
+.contact-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-left {
+  text-align: center;
+  align-items: center;
+}
+
+.contact-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-icon {
+  font-size: 1.8rem;
+  text-decoration: none;
+  color: var(--ink-blue) !important;
+  border-bottom: 2px solid transparent;
+  padding: 2px 5px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  border-bottom: 2px solid var(--ink-blue);
+  transform: translateY(-3px) rotate(-2deg);
+}
+
+.page:last-child {
+  border-bottom: none;
+}
+
+h1 { font-size: 5.5rem; }
+h2 { font-size: 3.5rem; }
+h3 { font-size: 2.2rem; }
+
+h1, h2, h3, .handwritten, input, textarea, button, form, p, ul {
+  font-family: 'Caveat', cursive;
+  color: var(--ink-blue);
+  line-height: 1.1;
+  text-shadow: 0.1px 0.1px 0.5px var(--ink-blue); /* Subtle ink bleed */
+  text-align: center;
+}
+
+/* Highlighter Animation */
+.highlight {
+  background: linear-gradient(104deg, rgba(255, 255, 0, 0) 0.9%, rgba(255, 255, 0, 0.3) 2.4%, rgba(255, 255, 0, 0.4) 5.8%, rgba(255, 255, 0, 0.1) 93%, rgba(255, 255, 0, 0.5) 96%, rgba(255, 255, 0, 0) 98%);
+  background-size: 0% 100%;
+  background-repeat: no-repeat;
+  animation: highlight 1.5s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes highlight {
+  to { background-size: 100% 100%; }
+}
+
+.sketch-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  background: white;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.sketch-card h3 {
+  margin-top: 0;
+}
+
+.btn-hand {
+  display: inline-block;
+  padding: 12px 35px;
+  background: transparent;
+  border: 2px solid var(--ink-blue);
+  color: var(--ink-blue);
+  font-family: 'Caveat', cursive;
+  font-size: 2rem;
+  text-decoration: none;
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto 0;
+  align-items: center;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid rgba(0, 51, 153, 0.2);
+  border-radius: 4px;
+  font-size: 1.3rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: var(--ink-blue);
+}
+
+#form-status.success {
+  color: #003399; /* Blue ink */
+  font-weight: bold;
+}
+
+#form-status.error {
+  color: #cc0000; /* Red ink for errors */
+}
+
+.btn-hand:hover {
+  background: var(--ink-blue);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 30px;
+    transform: none !important;
+  }
+  
+  h1 { font-size: 3rem; }
+  h2 { font-size: 2.2rem; }
+  h3 { font-size: 1.8rem; }
+  
+  .hero-left p, .hero-right p {
+    font-size: 1.3rem;
+  }
+
+  .hero-split {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    min-height: auto;
+  }
+  
+  .hero-left, .hero-right {
+    text-align: center;
+    align-items: center;
+  }
+  
+  .hero-center, .projects-center, .skills-center {
+    order: -1; /* Move image to top on mobile */
+  }
+
+  .projects-split, .skills-split, .contact-split {
+    flex-direction: column;
+    align-items: center;
+  }
+}

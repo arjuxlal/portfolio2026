@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Handwritten Portfolio</title>
+  </head>
+  <body>
+    <div class="notebook-container">
+      <!-- Section 1: Hero -->
+      <section class="page hero-split" id="hero">
+        <div class="hero-column hero-left">
+          <h1 class="handwritten">Hello, I'm <span class="highlight">Arjun Lal</span>.</h1>
+          <p class="handwritten">Full-stack Developer & Creative Coder</p>
+        </div>
+        
+        <div class="hero-column hero-center">
+          <img src="/images/hero/Blue%20Sketch.png" alt="Hero Sketch" class="hero-img">
+        </div>
+        
+        <div class="hero-column hero-right">
+          <p class="handwritten">I specialize in building dynamic, user-centric platforms like FeroxRoamer and NebulaKicks. With a deep focus on TypeScript, modern frameworks, and elegant UI, I transform complex ideas into scribbled-down digital reality.</p>
+          <a href="#projects" class="btn-hand" style="margin-top: 20px;">Flip to Projects</a>
+        </div>
+      </section>
+
+      <!-- Section 2: Projects -->
+      <section class="page" id="projects">
+        <h2 class="section-title">Field Notes & Projects</h2>
+        
+        <div class="projects-split">
+          <!-- Left Column: 2 Projects -->
+          <div class="projects-column projects-left">
+            <div class="sketch-card">
+              <h3>FeroxRoamer</h3>
+              <p>A full-featured social media platform specifically tailored for travelers to share stories.</p>
+              <a href="https://github.com/arjuxlal/FeroxRoamer" class="btn-hand" target="_blank" style="font-size: 1rem; padding: 5px 15px;">View Code</a>
+            </div>
+            <div class="sketch-card">
+              <h3>NebulaKicks</h3>
+              <p>A modern, high-performance E-commerce platform built for a seamless shopping experience.</p>
+              <a href="https://github.com/arjuxlal/NebulaKicks" class="btn-hand" target="_blank" style="font-size: 1rem; padding: 5px 15px;">Explore</a>
+            </div>
+          </div>
+
+          <!-- Middle Column: Image -->
+          <div class="projects-column projects-center">
+            <img src="/images/hero/Project page image.png" alt="Project Logic Sketch" class="hero-img">
+          </div>
+
+          <!-- Right Column: 2 Projects -->
+          <div class="projects-column projects-right">
+            <div class="sketch-card">
+              <h3>Lamborghini Animated</h3>
+              <p>An interactive and visually stunning animated experience using TypeScript and CSS logic.</p>
+              <a href="https://github.com/arjuxlal/Lamborghini_Animated" class="btn-hand" target="_blank" style="font-size: 1rem; padding: 5px 15px;">Live Demo</a>
+            </div>
+            <div class="sketch-card">
+              <h3>AI Assistant</h3>
+              <p>A personal intelligent helper designed to automate tasks and provide real-time assistance.</p>
+              <a href="https://github.com/arjuxlal/AI-Assistant" class="btn-hand" target="_blank" style="font-size: 1rem; padding: 5px 15px;">Try It</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Skills/About -->
+      <section class="page" id="about">
+        <h2 class="section-title">My Toolkit</h2>
+        
+        <div class="skills-split">
+          <!-- Left Column: 2 Skills -->
+          <div class="skills-column skills-left">
+            <ul class="skill-list">
+              <li>✓ TypeScript & Javascript</li>
+              <li>✓ HTML5 & CSS3 Animations</li>
+            </ul>
+          </div>
+
+          <!-- Middle Column: Image -->
+          <div class="skills-column skills-center">
+            <img src="/images/hero/Skill%20page%20image.png" alt="Skill Sketch" class="hero-img">
+          </div>
+
+          <!-- Right Column: 2 Skills -->
+          <div class="skills-column skills-right">
+            <ul class="skill-list">
+              <li>✓ Social & E-Commerce Logic</li>
+              <li>✓ Creative Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+        
+        <p style="margin-top: 30px;">I prefer building tools that are simple, effective, and fun to use.</p>
+      </section>
+
+      <!-- Section 4: Contact -->
+      <section class="page" id="contact">
+        <h2 class="section-title">Drop a Note</h2>
+        
+        <div class="contact-split">
+          <!-- Left Column: Text & Form -->
+          <div class="contact-column contact-left">
+            <p>Want to collaborate? <br>Scribble your thoughts below.</p>
+            <form id="contact-form" class="contact-form">
+              <input type="text" name="name" placeholder="Your Name" class="handwritten" required>
+              <input type="email" name="email" placeholder="Email Address" class="handwritten" required>
+              <textarea name="message" placeholder="Your Message" rows="5" class="handwritten" required></textarea>
+              <button type="submit" class="btn-hand">Send Note</button>
+              <div id="form-status" class="handwritten" style="margin-top: 15px; min-height: 24px;"></div>
+            </form>
+            <div class="social-links" style="margin-top: 30px; display: flex; gap: 20px; justify-content: center;">
+              <a href="https://github.com/arjuxlal" class="social-icon" target="_blank">GitHub</a>
+              <a href="https://www.linkedin.com/in/arjun-lal-8a793b322" class="social-icon" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Image -->
+          <div class="contact-column contact-right">
+            <img src="/images/hero/contact%20us%20.png" alt="Contact Sketch" class="hero-img">
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
